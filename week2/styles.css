@@ -1,12 +1,26 @@
 
 :root {
-    --brand: #1d4e89;
-    --brand-soft: #e0ecf8;
+    --brand: #2e7d32;
+    --brand-soft: #e8f5e9;
     --surface: #ffffff;
-    --page: #f4f7fa;
+    --page: #f4f9f4;
     --text: #1f2933;
-    --border: #d9e2ec;
+    --border: #c8e6c9;
     --radius: 8px;
+    --overlay: rgba(255, 255, 255, 0.78);
+}
+
+/* DARK THEME */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --brand: #1b5e20;
+        --brand-soft: #263d2a;
+        --surface: #1e2930;
+        --page: #121a16;
+        --text: #f1f5f2;
+        --border: #405447;
+        --overlay: rgba(10, 20, 15, 0.82);
+    }
 }
 
 * {
@@ -18,7 +32,14 @@ body {
     font-size: 1rem;
     line-height: 1.5;
     margin: 0;
-    background: var(--page);
+    background-color: var(--page);
+    background-image:
+        linear-gradient(var(--overlay), var(--overlay)),
+        url("school.jpg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
     color: var(--text);
 }
 
@@ -26,6 +47,7 @@ header {
     background: var(--brand);
     color: white;
     padding: 16px 24px;
+    border-bottom: 5px solid #fbc02d;
 }
 
 main {
@@ -52,6 +74,9 @@ main {
 footer {
     text-align: center;
     padding: 16px;
+    background: var(--brand);
+    color: white;
+    border-top: 5px solid #fbc02d;
 }
 
 nav ul {
@@ -78,6 +103,7 @@ table {
     border-collapse: collapse;
     width: 100%;
     background: var(--surface);
+    color: var(--text);
 }
 
 th, td {
@@ -96,6 +122,8 @@ input, select, textarea {
     border: 1px solid var(--border);
     border-radius: 4px;
     font: inherit;
+    background: var(--surface);
+    color: var(--text);
 }
 
 input:focus, select:focus, textarea:focus {
@@ -113,5 +141,5 @@ button {
 }
 
 button:hover {
-    background: #163b69;
+    background: #1b5e20;
 }
