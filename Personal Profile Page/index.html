@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile - Francis Bernard Panelo</title>
+</head>
+<body>
+
+    <header>
+        <h1>My Personal Profile</h1>
+        <p>Welcome to my personal webpage!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#interests">My Interests</a></li>
+            <li><a href="#schedule">My Schedule</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <figure>
+                <img src="francis.jpg" alt="Francis Bernard Panelo" width="200">
+                <figcaption>My personal profile picture</figcaption>
+            </figure>
+
+            <p>Hello! My name is Francis Bernard J. Panelo.</p>
+            <p>I am 20 years old and currently taking Bachelor of Science in Computer Science at Don Mariano Marcos Memorial State University - South La Union Campus.</p>
+        </section>
+
+        <section id="interests">
+            <h2>My Interests and Hobbies</h2>
+
+            <p>I enjoy learning new things and improving my skills.</p>
+
+            <ul>
+                <li>Programming and coding</li>
+                <li>Learning about technology and AI</li>
+                <li>Cooking</li>
+                <li>Playing computer games</li>
+            </ul>
+
+            <h3>My Goals</h3>
+            <p>My goal is to improve my programming skills, create useful applications and become a successful computer professional in the future.</p>
+        </section>
+
+        <section id="schedule">
+            <h2>My Weekly Schedule</h2>
+
+            <table>
+                <caption>My Weekly Activities</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Day</th>
+                        <th scope="col">Activity</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Attend Classes</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>Study and Review Lessons</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>Programming Practice</td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td>Attend Classes</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>Complete School Activities</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <p>Feel free to send me a message using the form below.</p>
+
+            <form action="#" method="get">
+
+                <p>
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone">
+                </p>
+
+                <p>
+                    <label for="reason">Reason for Contact:</label>
+                    <select id="reason" name="reason" required>
+                        <option value="">Select a reason</option>
+                        <option value="question">Question</option>
+                        <option value="suggestion">Suggestion</option>
+                        <option value="other">Other</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="agree" name="agree" required>
+                    <label for="agree">I agree to submit this form.</label>
+                </p>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Francis Bernard Panelo. All Rights Reserved.</p>
+        <p>BSCS Student - DMMMSU-SLUC</p>
+    </footer>
+
+</body>
+</html>
