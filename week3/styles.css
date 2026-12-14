@@ -15,7 +15,7 @@ body {
     background-color: #f1f1f1;
 }
 
-/* Header with Flexbox */
+/* Header */
 header {
     background-color: var(--brand);
     color: white;
@@ -54,6 +54,17 @@ main {
     padding: 0 16px;
 }
 
+#about {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+#about h2 {
+    color: var(--brand);
+}
+
 /* Notices with Grid */
 .notices {
     display: grid;
@@ -66,11 +77,10 @@ main {
     padding: 20px;
     border: 1px solid #ccc;
     border-radius: 5px;
-    margin-bottom: 0;
 }
 
 .notice h3 {
-    color: #1d6b3a;
+    color: var(--brand);
 }
 
 /* Sidebar */
