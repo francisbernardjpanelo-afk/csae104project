@@ -1,134 +1,173 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Macalva Elementary School</title>
+
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
     <header>
         <h1>Macalva Elementary School</h1>
-
-        <nav>
+         
+        <nav aria-label="Main">
             <ul>
-                <li><a href="#home">HOME</a></li>
-                <li><a href="#about">About Us</a></li>
                 <li><a href="#notices">Announcements</a></li>
-                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="#deadlines">School Activities</a></li>
+                <li><a href="#submit">Submit a Notice</a></li>
             </ul>
         </nav>
     </header>
 
-    <main id="home">
+    <main>
 
-        <h2>Welcome to Macalva Elementary School</h2>
+        <section id="notices">
+            <h2>Latest School Announcements</h2>
 
-        <section id="about">
-            <h2>About Our School</h2>
-            <p>
-                Macalva Elementary School is dedicated to providing
-                quality education and a safe learning environment
-                for young learners. We help pupils develop their
-                knowledge, skills, values, and confidence.
-            </p>
+            <div class="notices">
+
+                <article class="notice">
+                    <h2>Enrollment for School Year 2027-2028</h2>
+                    <p class="meta">
+                        <time datetime="2026-12-10">10 December 2026</time>
+                        · <span class="tag">Academic</span>
+                    </p>
+                    <p>Parents are reminded to prepare the necessary documents for the upcoming school year enrollment.</p>
+                </article>
+
+                <article class="notice">
+                    <h2>Christmas Party Celebration</h2>
+                    <p class="meta">
+                        <time datetime="2026-12-18">18 December 2026</time>
+                        · <span class="tag">Event</span>
+                    </p>
+                    <p>All pupils are invited to join the school's Christmas party.</p>
+                </article>
+
+                <article class="notice">
+                    <h2>Clean and Green School Program</h2>
+                    <p class="meta">
+                        <time datetime="2026-12-15">15 December 2026</time>
+                        · <span class="tag">General</span>
+                    </p>
+                    <p>All pupils are encouraged to help keep the school clean.</p>
+                </article>
+
+                <article class="notice">
+                    <h2>Reading Month Activity</h2>
+                    <p class="meta">
+                        <time datetime="2027-01-25">25 January 2027</time>
+                        · <span class="tag">Academic</span>
+                    </p>
+                    <p>Students are encouraged to participate in the school's reading activities.</p>
+                </article>
+
+                <article class="notice">
+                    <h2>School Recognition Day</h2>
+                    <p class="meta">
+                        <time datetime="2027-01-30">30 January 2027</time>
+                        · <span class="tag">Event</span>
+                    </p>
+                    <p>Join us in recognizing the achievements of our pupils.</p>
+                </article>
+
+                <article class="notice">
+                    <h2>School Health and Safety Program</h2>
+                    <p class="meta">
+                        <time datetime="2027-02-05">5 February 2027</time>
+                        · <span class="tag">General</span>
+                    </p>
+                    <p>Everyone is reminded to practice cleanliness and safety inside the school.</p>
+                </article>
+
+            </div>
         </section>
 
-        <h2>School Announcements</h2>
+        <section>
+            <h2>Announcement Categories</h2>
+            <ul>
+                <li>Academic</li>
+                <li>School Events</li>
+                <li>General Information</li>
+            </ul>
+        </section>
 
-        <section class="notices" id="notices">
+        <section id="submit">
+            <h2>Submit a School Announcement</h2>
 
-            <article class="notice">
-                <h3>Enrollment Announcement</h3>
+            <form action="#" method="post">
+
                 <p>
-                    Enrollment is now open for all incoming and
-                    returning elementary pupils. Visit the school
-                    office for registration requirements.
+                    <label for="title">Announcement Title</label><br>
+                    <input type="text" id="title" name="title"
+                    required maxlength="100">
                 </p>
-            </article>
 
-            <article class="notice">
-                <h3>Class Schedule</h3>
                 <p>
-                    All pupils are reminded to follow their assigned
-                    class schedules and arrive at school on time.
+                    <label for="category">Category</label><br>
+                    <select id="category" name="category">
+                        <option value="academic">Academic</option>
+                        <option value="event">School Event</option>
+                        <option value="general">General</option>
+                    </select>
                 </p>
-            </article>
 
-            <article class="notice">
-                <h3>School Activities</h3>
                 <p>
-                    Pupils are encouraged to participate in school
-                    programs, sports activities, and special events.
+                    <label for="date">Date</label><br>
+                    <input type="date" id="date" name="date">
                 </p>
-            </article>
 
-            <article class="notice">
-                <h3>Reading Program</h3>
                 <p>
-                    Pupils are encouraged to read books every day
-                    to improve their reading and comprehension skills.
+                    <label for="message">Announcement Message</label><br>
+                    <textarea id="message" name="message"
+                    rows="4" required></textarea>
                 </p>
-            </article>
 
-            <article class="notice">
-                <h3>Examination Schedule</h3>
                 <p>
-                    Pupils should prepare for their upcoming
-                    examinations by reviewing their lessons.
+                    <label for="email">Your Email</label><br>
+                    <input type="email" id="email" name="email" required>
                 </p>
-            </article>
 
-            <article class="notice">
-                <h3>Important Reminder</h3>
-                <p>
-                    Always wear your proper school uniform,
-                    bring your school supplies, and follow school rules.
-                </p>
-            </article>
+                <button type="submit">Submit Announcement</button>
 
+            </form>
         </section>
 
     </main>
 
-    <aside>
-        <h2>Important School Dates</h2>
+    <aside id="deadlines">
+        <h2>Upcoming School Activities</h2>
 
         <table>
+            <caption>School Activities and Important Dates</caption>
             <thead>
                 <tr>
-                    <th>Activity</th>
-                    <th>Date</th>
+                    <th scope="col">Activity</th>
+                    <th scope="col">Date</th>
                 </tr>
             </thead>
-
             <tbody>
                 <tr>
-                    <td>Enrollment</td>
-                    <td>June 1</td>
+                    <td>Submission of School Projects</td>
+                    <td>January 20</td>
                 </tr>
-
                 <tr>
-                    <td>First Day of Classes</td>
-                    <td>June 15</td>
+                    <td>Reading Month Activity</td>
+                    <td>January 25</td>
                 </tr>
-
                 <tr>
-                    <td>School Program</td>
-                    <td>July 10</td>
+                    <td>School Recognition Day</td>
+                    <td>January 30</td>
                 </tr>
             </tbody>
         </table>
-
-        <img src="Macalva.jpg" alt="Macalva Elementary School">
     </aside>
 
-    <footer id="contact">
+    <footer>
         <p>Macalva Elementary School</p>
-        <p>Providing Quality Education for Every Child</p>
-        <p>Contact Us: Visit our school office for inquiries.</p>
+        <p>Learning Today, Leading Tomorrow!</p>
     </footer>
 
 </body>

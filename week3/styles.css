@@ -1,6 +1,11 @@
-
 :root {
-    --brand: #1d6b3a;
+    --brand: #2e7d32;
+    --brand-soft: #e8f5e9;
+    --surface: #ffffff;
+    --page: #f4f9f4;
+    --text: #1f2933;
+    --border: #c8e6c9;
+    --radius: 8px;
 }
 
 * {
@@ -8,30 +13,27 @@
 }
 
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
     display: grid;
     gap: 16px;
-    background-color: #f1f1f1;
+    font-family: system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0;
+    background: var(--page);
+    color: var(--text);
 }
 
-/* Header */
 header {
-    background-color: var(--brand);
-    color: white;
-    padding: 16px;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 8px 24px;
+    background: var(--brand);
+    color: white;
+    padding: 16px 24px;
 }
 
-header h1 {
-    font-size: 22px;
-}
-
-/* Navigation */
 nav ul {
     display: flex;
     flex-wrap: wrap;
@@ -46,26 +48,18 @@ nav a {
     text-decoration: none;
 }
 
-/* Main Content */
+nav a:hover {
+    text-decoration: underline;
+}
+
 main {
     max-width: 1100px;
-    width: 100%;
     margin: 24px auto;
     padding: 0 16px;
+    width: 100%;
+    min-width: 0;
 }
 
-#about {
-    background-color: white;
-    padding: 20px;
-    border-radius: 5px;
-    margin-bottom: 25px;
-}
-
-#about h2 {
-    color: var(--brand);
-}
-
-/* Notices with Grid */
 .notices {
     display: grid;
     gap: 16px;
@@ -73,70 +67,104 @@ main {
 }
 
 .notice {
-    background-color: white;
-    padding: 20px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    margin-bottom: 0;
+    min-width: 0;
 }
 
-.notice h3 {
-    color: var(--brand);
+.tag {
+    background: var(--brand-soft);
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-size: 0.85rem;
 }
 
-/* Sidebar */
 aside {
     padding: 16px;
-    background-color: white;
-    margin: 0 16px;
-}
-
-aside img {
-    max-width: 100%;
-    height: auto;
-    margin-top: 15px;
+    min-width: 0;
 }
 
 table {
-    width: 100%;
-    border-collapse: collapse;
     display: block;
     overflow-x: auto;
+    border-collapse: collapse;
+    width: 100%;
+    background: var(--surface);
 }
 
 th, td {
-    border: 1px solid #ccc;
-    padding: 10px;
+    border: 1px solid var(--border);
+    padding: 8px;
     text-align: left;
 }
 
-/* Footer */
-footer {
-    background-color: var(--brand);
-    color: white;
-    text-align: center;
-    padding: 15px;
+th {
+    background: var(--brand-soft);
 }
 
-/* Tablet */
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font: inherit;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 3px solid var(--brand);
+}
+
+button {
+    background: var(--brand);
+    color: white;
+    border: 0;
+    border-radius: var(--radius);
+    padding: 10px 20px;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1b5e20;
+}
+
+footer {
+    text-align: center;
+    padding: 16px;
+    background: var(--brand);
+    color: white;
+}
+
+/* TABLET */
 @media (min-width: 600px) {
     .notices {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-/* Desktop */
+/* DESKTOP */
 @media (min-width: 960px) {
+    .notices {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    header {
+        padding: 24px 32px;
+    }
+
     body {
         grid-template-columns: 1fr 300px;
         grid-template-areas:
             "header header"
-            "main aside"
+            "main   aside"
             "footer footer";
     }
 
     header {
         grid-area: header;
-        padding: 24px 32px;
     }
 
     main {
@@ -145,19 +173,9 @@ footer {
 
     aside {
         grid-area: aside;
-        margin: 24px 16px;
     }
 
     footer {
         grid-area: footer;
     }
-
-    .notices {
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
-
-img {
-    max-width: 100%;
-    height: auto;
 }
